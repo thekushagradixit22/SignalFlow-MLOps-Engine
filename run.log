@@ -1,0 +1,13 @@
+2026-05-09T08:34:42 | INFO     | ========== MLOps Batch Pipeline START ==========
+2026-05-09T08:34:42 | INFO     | Input:  data.csv
+2026-05-09T08:34:42 | INFO     | Config: config.yaml
+2026-05-09T08:34:42 | INFO     | Output: metrics.json
+2026-05-09T08:34:42 | INFO     | Log:    run.log
+2026-05-09T08:34:42 | INFO     | Config loaded and validated: seed=42, window=20, version=v1
+2026-05-09T08:34:42 | INFO     | NumPy random seed set to 42.
+2026-05-09T08:34:42 | INFO     | Data loaded: 10000 rows, 6 columns.
+2026-05-09T08:34:42 | INFO     | Rolling mean computed (window=20). NaN rows for warm-up: 19.
+2026-05-09T08:34:42 | INFO     | Signals generated. Valid signals: 9981.
+2026-05-09T08:34:42 | INFO     | Metrics summary: rows=10000, signal_rate=0.4950, latency_ms=22
+2026-05-09T08:34:42 | INFO     | Metrics written to: metrics.json
+2026-05-09T08:34:42 | INFO     | ========== MLOps Batch Pipeline COMPLETE (success) ==========
